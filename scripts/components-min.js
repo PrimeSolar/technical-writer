@@ -1,1 +1,1 @@
-import"./years-of-experience-min.js";import"./menu-min.js";import"./resume-copy-buttons-min.js";import"./resume-download-min.js";import"./resume-skills-min.js";import"./to-top.js";import"./resume-projects-min.js";import"./contact-details-min.js";import"./footer-min.js";
+import"./years-of-experience-min.js";import"./menu-min.js";import"./to-top.js";import"./contact-details-min.js";import"./footer-min.js";
