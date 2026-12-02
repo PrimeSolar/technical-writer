@@ -79,7 +79,7 @@
   }
 
   .project-card {
-    flex-basis: calc(45vw - 14rem);
+    flex-basis: calc(45vw - 7rem);
     flex-grow: 0;
     flex-shrink: 0;
   }
@@ -205,6 +205,12 @@
 
   .contact {
     width: fit-content; /* Set the width of the element. */
+  }
+}
+
+@media (min-width: 1410px) {
+  .project-card {
+    flex-basis: calc(32vw - 7rem);
   }
 }
 
