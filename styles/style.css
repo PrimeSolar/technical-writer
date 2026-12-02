@@ -855,7 +855,9 @@ article .badge {
 .project-image {
   width: 90%;
   height: 90%;
+  border: 1px solid #cdcdcd;
   border-radius: 2rem;
+  box-shadow: #0000001a 0px 4px 12px;
 }
 
 .project-title {
